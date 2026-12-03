@@ -1,5 +1,7 @@
-const GEO_URL = import.meta.env.VITE_GEO_URL
-const WEATHER_URL = import.meta.env.VITE_WEATHER_URL
+const GEO_URL =
+  import.meta.env.VITE_GEO_URL || 'https://geocoding-api.open-meteo.com/v1'
+const WEATHER_URL =
+  import.meta.env.VITE_WEATHER_URL || 'https://api.open-meteo.com/v1'
 
 export async function fetchWeatherByCity(cityName) {
   // الطلب الأول: الإحداثيات
